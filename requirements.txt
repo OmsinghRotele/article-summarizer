@@ -1,6 +1,8 @@
+gradio==4.44.0
 transformers==4.44.0
-torch==2.0.1
+torch>=2.2.0
 huggingface_hub==0.24.7
 sentencepiece==0.2.0
 numpy<2
-starlette==0.27.0
+starlette==0.37.2
+jinja2==3.0.3
